@@ -1,0 +1,180 @@
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html.lenis.lenis-smooth {
+    scroll-behavior: auto;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+    line-height: 1.12;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ocean-blue);
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle scrapbook paper texture (sparingly applied on paper surfaces) */
+.paper-grain {
+  background-color: var(--color-cream);
+  background-image:
+    radial-gradient(color-mix(in srgb, var(--color-sakura-pink) 24%, transparent) 0.75px, transparent 0.75px),
+    radial-gradient(color-mix(in srgb, var(--color-lavender) 20%, transparent) 0.75px, transparent 0.75px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Lightweight CSS keyframe animations (transform & opacity only) */
+@keyframes petal-drift {
+  0% {
+    transform: translate3d(0, -10%, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--petal-opacity, 0.75);
+  }
+  85% {
+    opacity: var(--petal-opacity, 0.75);
+  }
+  100% {
+    transform: translate3d(var(--petal-sway, 48px), 108vh, 0) rotate(var(--petal-rotate, 260deg));
+    opacity: 0;
+  }
+}
+
+@keyframes gentle-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes sparkle-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes wave-sway {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-16px, 3px, 0);
+  }
+}
+
+@keyframes orca-glide {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translate3d(14px, -9px, 0) rotate(1.5deg);
+  }
+}
+
+@keyframes bubble-rise {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.85);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.55;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(var(--bubble-drift, 10px), -140px, 0) scale(1.05);
+    opacity: 0;
+  }
+}
+
+.animate-petal-drift {
+  animation: petal-drift var(--petal-duration, 14s) linear infinite;
+  animation-delay: var(--petal-delay, 0s);
+  will-change: transform, opacity;
+}
+
+.animate-gentle-float {
+  animation: gentle-float 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-sparkle-twinkle {
+  animation: sparkle-twinkle var(--sparkle-duration, 3.6s) ease-in-out infinite;
+  animation-delay: var(--sparkle-delay, 0s);
+}
+
+.animate-wave-sway {
+  animation: wave-sway 7s ease-in-out infinite;
+}
+
+.animate-orca-glide {
+  animation: orca-glide 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-bubble-rise {
+  animation: bubble-rise var(--bubble-duration, 8s) ease-in-out infinite;
+  animation-delay: var(--bubble-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-petal-drift,
+  .animate-gentle-float,
+  .animate-sparkle-twinkle,
+  .animate-wave-sway,
+  .animate-orca-glide,
+  .animate-bubble-rise {
+    animation: none !important;
+  }
+}

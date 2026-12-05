@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+worker/node_modules/
+
+# Production builds
+dist/
+.wrangler/
+
+# Environment and secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Private Instagram exports and raw personal archives
+private-exports/
+instagram-export/
+**/instagram_friendship_report.pdf
+**/*.html.bak
+
+# Editor and OS files
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea/

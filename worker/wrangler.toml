@@ -1,0 +1,12 @@
+name = "wrapped-26-message-worker"
+main = "src/index.js"
+compatibility_date = "2025-11-01"
+
+[vars]
+# Comma-separated allowed browser origins (no trailing slashes).
+# Add your GitHub Pages origin (e.g. https://YOUR_USERNAME.github.io) before deploying.
+ALLOWED_ORIGINS = "http://localhost:5173,http://127.0.0.1:5173"
+
+# Optional rate limit tuning (defaults: 5 requests per 10 minutes per IP)
+RATE_LIMIT_MAX = "5"
+RATE_LIMIT_WINDOW_MS = "600000"

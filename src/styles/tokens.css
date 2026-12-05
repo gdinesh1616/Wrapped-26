@@ -1,0 +1,52 @@
+:root {
+  /* Core brand & story palette */
+  --color-sakura-pink: #f7c9d8;
+  --color-soft-pink: #fce8ef;
+  --color-ocean-blue: #173c60;
+  --color-deep-navy: #101b35;
+  --color-lavender: #dcd5f5;
+  --color-cream: #fff9f2;
+  --color-white: #ffffff;
+
+  /* Derived semantic surface & ink tokens (high contrast) */
+  --color-ink: var(--color-deep-navy);
+  --color-ink-secondary: color-mix(in srgb, var(--color-ocean-blue) 86%, var(--color-deep-navy));
+  --color-ink-muted: color-mix(in srgb, var(--color-ocean-blue) 68%, var(--color-cream));
+  --color-ink-on-dark: var(--color-cream);
+  --color-ink-on-dark-muted: color-mix(in srgb, var(--color-lavender) 82%, var(--color-white));
+
+  --color-sakura-accent: color-mix(in srgb, var(--color-sakura-pink) 64%, var(--color-ocean-blue));
+  --color-sakura-tint: color-mix(in srgb, var(--color-sakura-pink) 36%, var(--color-cream));
+  --color-lavender-tint: color-mix(in srgb, var(--color-lavender) 46%, var(--color-cream));
+  --color-ocean-surface: color-mix(in srgb, var(--color-ocean-blue) 84%, var(--color-deep-navy));
+  --color-ocean-glow: color-mix(in srgb, var(--color-ocean-blue) 45%, var(--color-lavender));
+  --color-glass-blue: color-mix(in srgb, var(--color-ocean-blue) 48%, transparent);
+  --color-glass-border: color-mix(in srgb, var(--color-lavender) 42%, var(--color-white) 28%);
+  --color-sky-petal: color-mix(in srgb, var(--color-lavender) 62%, var(--color-ocean-blue) 28%);
+  --color-blue-midnight: color-mix(in srgb, var(--color-deep-navy) 92%, var(--color-ocean-blue));
+  --color-blue-twilight: color-mix(in srgb, var(--color-ocean-blue) 88%, var(--color-lavender) 12%);
+  --color-blue-starlight: color-mix(in srgb, var(--color-ocean-blue) 68%, var(--color-lavender) 32%);
+
+  --color-border-paper: color-mix(in srgb, var(--color-sakura-pink) 52%, var(--color-ocean-blue) 16%);
+  --color-border-dark: color-mix(in srgb, var(--color-lavender) 24%, transparent);
+
+  /* Typography families */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', 'Comic Sans MS', cursive;
+
+  /* Shadows & elevation */
+  --shadow-paper: 0 12px 32px -12px color-mix(in srgb, var(--color-deep-navy) 14%, transparent),
+    0 2px 8px -2px color-mix(in srgb, var(--color-deep-navy) 8%, transparent);
+  --shadow-polaroid: 0 18px 40px -14px color-mix(in srgb, var(--color-deep-navy) 22%, transparent),
+    0 4px 12px -4px color-mix(in srgb, var(--color-deep-navy) 10%, transparent);
+  --shadow-glow-sakura: 0 10px 28px -8px color-mix(in srgb, var(--color-sakura-pink) 58%, transparent);
+
+  /* Radii */
+  --radius-card: 1.25rem;
+  --radius-polaroid: 0.9rem;
+  --radius-pill: 9999px;
+
+  /* Motion timings */
+  --ease-gentle: cubic-bezier(0.22, 1, 0.36, 1);
+}
